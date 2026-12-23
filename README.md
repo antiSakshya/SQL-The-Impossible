@@ -20,7 +20,7 @@ Each chapter follows a story-driven but technically accurate approach:
 |---|---|---|
 | 00 | History and evolution of SQL | ✅ Completed |
 | 01 | Database fundamentals and RDBMS | ✅ Completed |
-| 02 | MySQL and environment setup | ⏳ Not started |
+| 02 | MySQL and environment setup | 🚧 In progress – installation reported complete |
 | 03 | SQL basics and commands | ⬜ Planned |
 | 04 | Filtering and sorting | ⬜ Planned |
 | 05 | SQL functions | ⬜ Planned |
@@ -30,13 +30,13 @@ Each chapter follows a story-driven but technically accurate approach:
 | 09 | Advanced SQL | ⬜ Planned |
 | 10 | Practical database projects | ⬜ Planned |
 
-**Current progress: 2 of 11 chapters completed (18.2%).**
+**Completed progress: 2 of 11 chapters (18.2%).** Chapter 02 is underway; the server connection and first query still need verification.
 
 ## Course roadmap
 
 - `00-SQL-History/` – where SQL came from and the problems it set out to solve.
 - `01-Database-Fundamentals/` – databases, DBMS/RDBMS, tables, keys and relationships.
-- `02-MySQL-Getting-Started/` – MySQL tools and first database.
+- `02-MySQL-Getting-Started/` – MySQL vs SQL, Server vs Workbench, setup and connection test.
 - Later chapters – querying, filtering, functions, joins, subqueries, normalization and advanced topics.
 - `10-Practical-Projects/` – apply the learning in realistic database projects.
 - `progress/` – course tracker and future updates.
@@ -74,6 +74,15 @@ As the course progresses, this project will gain schema design, constraints, rel
 - Relationships and referential integrity.
 - Data redundancy and introduction to insertion, update and deletion anomalies.
 - Introduction to normalization.
+
+## In progress
+
+### Chapter 02 – MySQL and environment setup
+
+- SQL vs MySQL.
+- MySQL Server vs MySQL Workbench.
+- Windows installation and common local connection settings.
+- Installation reported complete; connection verification and first query remain.
 
 ## How progress is recorded
 
